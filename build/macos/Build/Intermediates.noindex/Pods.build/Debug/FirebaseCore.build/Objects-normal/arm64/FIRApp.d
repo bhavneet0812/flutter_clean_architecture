@@ -1,0 +1,24 @@
+dependencies: \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Darwin.modulemap \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseCore.build/module.modulemap \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/FIRApp.m \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/ObjectiveC.modulemap \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/Public/FirebaseCore/FIRApp.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/FIRAnalyticsConfiguration.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/FIRBundleUtil.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/FIRComponentContainerInternal.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Extension/FIRComponentContainer.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Extension/FIRLibrary.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/FIRConfigurationInternal.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/Public/FirebaseCore/FIRConfiguration.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/Public/FirebaseCore/FIRLoggerLevel.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/FIRFirebaseUserAgent.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Extension/FIRAppInternal.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Extension/FIRHeartbeatLogger.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Extension/FIRLogger.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/FIROptionsInternal.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/Public/FirebaseCore/FIROptions.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCore/FirebaseCore/Sources/Public/FirebaseCore/FIRVersion.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/GoogleUtilities.build/module.modulemap

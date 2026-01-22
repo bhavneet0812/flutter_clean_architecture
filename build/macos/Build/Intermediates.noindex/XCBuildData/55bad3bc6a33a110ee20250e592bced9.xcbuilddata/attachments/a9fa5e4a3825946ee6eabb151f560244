@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/firebase_analytics-primary.dia",
+    "emit-module-dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/firebase_analytics-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/firebase_analytics-primary-emit-module.dia",
+    "pch" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/firebase_analytics-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/firebase_analytics-primary.swiftdeps"
+  },
+  "/Users/taponn/.pub-cache/hosted/pub.dev/firebase_analytics-12.1.1/macos/firebase_analytics/Sources/firebase_analytics/Constants.swift" : {
+    "const-values" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/Constants.swiftconstvalues",
+    "dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/Constants.d",
+    "diagnostics" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/Constants.dia",
+    "index-unit-output-path" : "/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/Constants.o",
+    "llvm-bc" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/Constants.bc",
+    "object" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/Constants.o",
+    "swift-dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/Constants.swiftdeps",
+    "swiftmodule" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/Constants~partial.swiftmodule"
+  },
+  "/Users/taponn/.pub-cache/hosted/pub.dev/firebase_analytics-12.1.1/macos/firebase_analytics/Sources/firebase_analytics/FirebaseAnalyticsMessages.g.swift" : {
+    "const-values" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsMessages.g.swiftconstvalues",
+    "dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsMessages.g.d",
+    "diagnostics" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsMessages.g.dia",
+    "index-unit-output-path" : "/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsMessages.g.o",
+    "llvm-bc" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsMessages.g.bc",
+    "object" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsMessages.g.o",
+    "swift-dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsMessages.g.swiftdeps",
+    "swiftmodule" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsMessages.g~partial.swiftmodule"
+  },
+  "/Users/taponn/.pub-cache/hosted/pub.dev/firebase_analytics-12.1.1/macos/firebase_analytics/Sources/firebase_analytics/FirebaseAnalyticsPlugin.swift" : {
+    "const-values" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsPlugin.swiftconstvalues",
+    "dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsPlugin.d",
+    "diagnostics" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsPlugin.dia",
+    "index-unit-output-path" : "/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsPlugin.o",
+    "llvm-bc" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsPlugin.bc",
+    "object" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsPlugin.o",
+    "swift-dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsPlugin.swiftdeps",
+    "swiftmodule" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/Objects-normal/arm64/FirebaseAnalyticsPlugin~partial.swiftmodule"
+  }
+}

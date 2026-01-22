@@ -1,0 +1,23 @@
+{
+  "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseSessions/FirebaseSessions/Sources/Public/SessionsDependencies.swift" : {
+    "const-values" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionsDependencies.swiftconstvalues",
+    "dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionsDependencies.d",
+    "diagnostics" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionsDependencies.dia",
+    "object" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionsDependencies.o",
+    "swift-dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionsDependencies.swiftdeps"
+  },
+  "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseSessions/FirebaseSessions/Sources/Public/SessionsProvider.swift" : {
+    "const-values" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionsProvider.swiftconstvalues",
+    "dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionsProvider.d",
+    "diagnostics" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionsProvider.dia",
+    "object" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionsProvider.o",
+    "swift-dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionsProvider.swiftdeps"
+  },
+  "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseSessions/FirebaseSessions/Sources/SessionInitiator.swift" : {
+    "const-values" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionInitiator.swiftconstvalues",
+    "dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionInitiator.d",
+    "diagnostics" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionInitiator.dia",
+    "object" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionInitiator.o",
+    "swift-dependencies" : "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseSessions.build/Objects-normal/arm64/SessionInitiator.swiftdeps"
+  }
+}

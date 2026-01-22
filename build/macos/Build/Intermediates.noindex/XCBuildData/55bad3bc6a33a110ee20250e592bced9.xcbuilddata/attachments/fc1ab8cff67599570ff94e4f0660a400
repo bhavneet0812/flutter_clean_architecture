@@ -1,0 +1,23 @@
+{
+  "version": 0,
+  "use-external-names": false,
+  "case-sensitive": false,
+  "roots": [{
+    "type": "directory",
+    "name": "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Products/Debug/FirebaseCrashlytics/FirebaseCrashlytics.framework/Modules",
+    "contents": [{
+      "type": "file",
+      "name": "module.modulemap",
+      "external-contents": "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseCrashlytics.build/unextended-module.modulemap",
+    }]
+    },
+    {
+    "type": "directory",
+    "name": "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Products/Debug/FirebaseCrashlytics/FirebaseCrashlytics.framework/Headers",
+    "contents": [{
+      "type": "file",
+      "name": "FirebaseCrashlytics-Swift.h",
+      "external-contents": "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseCrashlytics.build/unextended-interface-header.h",
+    }]
+  }]
+}

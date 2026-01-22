@@ -1,0 +1,27 @@
+dependencies: \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/FirebaseCrashlytics.build/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Darwin.modulemap \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Controllers/FIRCLSExistingReportManager.m \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Controllers/FIRCLSExistingReportManager.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/DarwinFoundation1.modulemap \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Controllers/FIRCLSManagerData.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Controllers/FIRCLSReportUploader.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/DataCollection/FIRCLSDataCollectionArbiter.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/DataCollection/FIRCLSDataCollectionToken.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Helpers/FIRCLSLogger.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Models/FIRCLSFileManager.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Models/FIRCLSInternalReport.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Helpers/FIRCLSFeatures.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Helpers/FIRCLSDefines.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Models/FIRCLSSettings.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/PromisesObjC.build/module.modulemap \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/PromisesObjC/Sources/FBLPromises/include/FBLPromises.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Private/FIRCLSOnDemandModel_Private.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Models/FIRCLSOnDemandModel.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Private/FIRCLSExistingReportManager_Private.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Private/FIRExceptionModel_Private.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FIRExceptionModel.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FIRStackFrame.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Private/FIRCrashlyticsReport_Private.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FIRCrashlyticsReport.h

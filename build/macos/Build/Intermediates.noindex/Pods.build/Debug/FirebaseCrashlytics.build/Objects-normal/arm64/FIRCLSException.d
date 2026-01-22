@@ -1,0 +1,36 @@
+dependencies: \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Handlers/FIRCLSException.mm \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Handlers/FIRCLSException.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Private/FIRExceptionModel_Private.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FIRExceptionModel.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FIRStackFrame.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Private/FIRStackFrame_Private.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Components/FIRCLSApplication.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Components/FIRCLSContext.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Components/FIRCLSBinaryImage.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Helpers/FIRCLSFeatures.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Helpers/FIRCLSDefines.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Helpers/FIRCLSFile.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Shared/FIRCLSMachO/FIRCLSMachO.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Components/FIRCLSHost.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Components/FIRCLSUserLogging.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Handlers/FIRCLSMachException.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Handlers/FIRCLSSignal.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Helpers/FIRCLSAllocate.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Helpers/FIRCLSInternalLogging.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Helpers/FIRCLSLogger.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Components/FIRCLSGlobals.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Components/FIRCLSProcess.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Handlers/FIRCLSHandler.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Helpers/FIRCLSUtility.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Controllers/FIRCLSReportManager_Private.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Controllers/FIRCLSReportManager.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FIRCrashlytics.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Public/FirebaseCrashlytics/FIRCrashlyticsReport.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Controllers/FIRCLSReportUploader.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Models/FIRCLSLaunchMarkerModel.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Models/FIRCLSFileManager.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Models/FIRCLSExecutionIdentifierModel.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Models/FIRCLSInternalReport.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Operations/Symbolication/FIRCLSDemangleOperation.h \
+  /Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/macos/Pods/FirebaseCrashlytics/Crashlytics/Crashlytics/Operations/Symbolication/FIRCLSThreadArrayOperation.h

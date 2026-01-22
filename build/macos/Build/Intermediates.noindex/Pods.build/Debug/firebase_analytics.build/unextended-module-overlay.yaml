@@ -1,0 +1,23 @@
+{
+  "version": 0,
+  "use-external-names": false,
+  "case-sensitive": false,
+  "roots": [{
+    "type": "directory",
+    "name": "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Products/Debug/firebase_analytics/firebase_analytics.framework/Modules",
+    "contents": [{
+      "type": "file",
+      "name": "module.modulemap",
+      "external-contents": "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/unextended-module.modulemap",
+    }]
+    },
+    {
+    "type": "directory",
+    "name": "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Products/Debug/firebase_analytics/firebase_analytics.framework/Headers",
+    "contents": [{
+      "type": "file",
+      "name": "firebase_analytics-Swift.h",
+      "external-contents": "/Users/taponn/Desktop/_/Work/Interviews/flutter_clean_architure/build/macos/Build/Intermediates.noindex/Pods.build/Debug/firebase_analytics.build/unextended-interface-header.h",
+    }]
+  }]
+}

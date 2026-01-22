@@ -1,0 +1,89 @@
+name: clean_architecture_app
+description: A complete Flutter clean architecture demo app.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.13.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  bloc: ^9.2.0
+  flutter_bloc: ^9.1.1
+  provider: ^6.1.5
+  
+  # Dependency Injection
+  get_it: ^9.2.0
+  injectable: ^2.7.1
+  
+  # Networking
+  dio: ^5.9.0
+  retrofit: ^4.9.2
+  
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  sqflite: ^2.4.2
+  
+  # Security
+  flutter_secure_storage: ^10.0.0
+  root_check: ^0.0.2+1
+  
+  # Firebase
+  firebase_core: ^4.4.0
+  firebase_analytics: ^12.1.1
+  firebase_crashlytics: ^5.0.7
+  firebase_messaging: ^16.1.1
+  
+  # Localization
+  intl: ^0.20.2
+  
+  # Utils
+  url_launcher: ^6.3.2
+  device_info_plus: ^12.3.0
+  permission_handler: ^12.0.1
+  package_info_plus: ^9.0.0
+  
+  # UI
+  cached_network_image: ^3.4.1
+  flutter_svg: ^2.2.3
+  shimmer: ^3.0.0
+  lottie: ^3.3.2
+  
+  # Functional Programming
+  dartz: ^0.10.1
+  equatable: ^2.0.8
+  
+  # Testing
+  mocktail: ^1.0.4
+  
+  # Development
+  json_serializable: ^6.11.2
+  build_runner: ^2.10.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  bloc_test: ^10.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/lottie/
+    - assets/translations/
+  
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700

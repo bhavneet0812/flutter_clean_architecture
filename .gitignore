@@ -1,0 +1,37 @@
+# Flutter Clean Architecture Project
+
+This directory contains the complete Flutter app source code with Clean Architecture.
+
+## Directory Contents
+
+- **lib/** - Main application source code
+  - **main.dart** - Entry point
+  - **bootstrap.dart** - App initialization
+  - **app.dart** - App widget
+  - **app_core/** - Core application functionality
+  - **shared/** - Shared components and utilities
+  - **data/** - Data layer (repositories, data sources)
+  - **domain/** - Domain layer (entities, use cases)
+  - **features/** - Feature modules
+  - **integrations/** - External service integrations
+  - **platform/** - Platform-specific code
+
+- **test/** - Test files
+  - **unit/** - Unit tests
+  - **widget/** - Widget tests
+  - **integration/** - Integration tests
+  - **golden/** - Golden/snapshot tests
+  - **mocks/** - Mock data and repositories
+
+- **tool/** - Build and generation scripts
+  - **scripts/** - Custom build scripts
+
+## Key Files
+
+- **pubspec.yaml** - Dependencies and project configuration
+- **analysis_options.yaml** - Linter rules and analysis configuration
+- **README.md** - Project documentation
+
+## Getting Started
+
+See the main [README.md](../README.md) for detailed instructions.
